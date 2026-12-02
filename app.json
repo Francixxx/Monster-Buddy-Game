@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "My Little Monster",
+    "slug": "my-little-monster",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/branding/icon.png",
+    "scheme": "mylittlemonster",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.mylittlemonster.game",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/branding/adaptive-foreground.png",
+        "backgroundColor": "#F5E2FB"
+      },
+      "permissions": [
+        "VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.mylittlemonster.game",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      ["expo-audio", {
+        "microphonePermission": false,
+        "recordAudioAndroid": false,
+        "enableBackgroundPlayback": false
+      }],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4EAFE",
+          "image": "./assets/branding/adaptive-foreground.png",
+          "imageWidth": 180
+        }
+      ],
+      "expo-audio"
+    ]
+  }
+}
